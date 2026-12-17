@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="navbar">
+
+    <a href="index.html">Home</a>
+    <a href="http://localhost:3000/students">Students</a>
+
+    <label for="search">Search Department :</label>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search Department"
+    > 
+
+    <button onclick="searchStudent()">Search Department</button>
+
+</div>
+
+<h2>Student Search Results</h2>
+
+<div id="result"></div>
+
+
+
+
+
+    <div class="container">
+        <h1>Registration Form</h1>
+        <form id="student_form">
+            
+
+            <label for="name"> Student Name:</label>
+            <input type="text" id="name" name="name" 
+               placeholder="Enter student name" required>
+
+            <label for="email"> Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter email" required>
+
+            <label for="department"> Department:</label>
+            <select id="department" name="department" required>
+                <option value="">Select department</option>
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="IT">IT</option>
+            </select>
+            <label for="phone"> Phone:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
+            <button type="submit">Register Student
+            </button>
+        </form>
+        <p id="message"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
